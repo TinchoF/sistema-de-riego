@@ -1,0 +1,16 @@
+# Firmware (PlatformIO)
+firmware/.pio/
+firmware/.vscode/
+
+# App (React Native / Expo)
+app/node_modules/
+app/.expo/
+app/dist/
+app/build/
+app/android/
+app/ios/
+app/.env*
+
+# OS
+.DS_Store
+Thumbs.db
